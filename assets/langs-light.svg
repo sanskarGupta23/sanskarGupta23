@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="222" viewBox="0 0 590 222" role="img" aria-label="Language breakdown">
+  <defs>
+    <clipPath id="lg-light"><rect width="590" height="222" rx="16"/></clipPath>
+    <clipPath id="bar-light"><rect x="32" y="82" width="526" height="14" rx="7"/></clipPath>
+  </defs>
+  <g clip-path="url(#lg-light)">
+    <rect width="590" height="222" fill="#ece8de"/>
+    <text x="32" y="42" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#e04826">PUBLIC REPO CODE</text>
+    <text x="558" y="42" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12" fill="#747067">BY BYTES</text>
+    <line x1="0" y1="60" x2="590" y2="60" stroke="#d4cec0" stroke-width="1"/>
+
+    <!-- Stacked bar -->
+    <g clip-path="url(#bar-light)">
+      <rect x="32" y="82" width="382" height="14" fill="#2d6a4f"/>
+      <rect x="414" y="82" width="80" height="14" fill="#c8553d"/>
+      <rect x="494" y="82" width="43" height="14" fill="#b58900"/>
+      <rect x="537" y="82" width="21" height="14" fill="#4a6fa5"/>
+    </g>
+
+    <!-- Legend 2x2 -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13.5">
+      <circle cx="38" cy="126" r="5.5" fill="#2d6a4f"/>
+      <text x="52" y="131" font-weight="700" fill="#141416">C#</text>
+      <text x="270" y="131" text-anchor="end" fill="#4a4741">72.7%</text>
+
+      <circle cx="318" cy="126" r="5.5" fill="#c8553d"/>
+      <text x="332" y="131" font-weight="700" fill="#141416">HTML</text>
+      <text x="558" y="131" text-anchor="end" fill="#4a4741">15.2%</text>
+
+      <circle cx="38" cy="158" r="5.5" fill="#b58900"/>
+      <text x="52" y="163" font-weight="700" fill="#141416">JavaScript</text>
+      <text x="270" y="163" text-anchor="end" fill="#4a4741">8.2%</text>
+
+      <circle cx="318" cy="158" r="5.5" fill="#4a6fa5"/>
+      <text x="332" y="163" font-weight="700" fill="#141416">CSS</text>
+      <text x="558" y="163" text-anchor="end" fill="#4a4741">3.9%</text>
+    </g>
+
+    <line x1="32" y1="180" x2="558" y2="180" stroke="#d4cec0" stroke-width="1"/>
+    <circle cx="38" cy="201" r="4.5" fill="#d97706"/>
+    <text x="52" y="205.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12" fill="#747067">PLUS PRIVATE SID REPO: <tspan fill="#4a4741" font-weight="600">Python · MuJoCo XML</tspan></text>
+  </g>
+  <rect x="0.75" y="0.75" width="588.5" height="220.5" rx="15.5" fill="none" stroke="#c5bfb0" stroke-width="1.5"/>
+</svg>

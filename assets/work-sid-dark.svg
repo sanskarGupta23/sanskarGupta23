@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-label="SID — Custom biped robot digital twin">
+  <defs>
+    <radialGradient id="sid-g-dark" cx="88%" cy="45%" r="36%">
+      <stop offset="0%" stop-color="#ff5c35" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ff5c35" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="sid-c-dark">
+      <path d="M 18 0 H 1168 L 1200 32 V 258 A 18 18 0 0 1 1182 276 H 18 A 18 18 0 0 1 0 258 V 18 A 18 18 0 0 1 18 0 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#sid-c-dark)">
+    <rect width="1200" height="276" fill="#141418"/>
+    <rect width="1200" height="276" fill="url(#sid-g-dark)"/>
+    <rect x="0" y="0" width="6" height="276" fill="#ff5c35"/>
+    <path d="M 1168 0 L 1200 32" stroke="#ff5c35" stroke-width="2.5" fill="none"/>
+
+    <!-- Index row -->
+    <text x="42" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#ff5c35">NO. 01</text>
+    <text x="116" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="1" fill="#7b7871">// FLAGSHIP BUILD · PRIVATE REPO (Open_Duck_Playground)</text>
+
+    <!-- Title -->
+    <text x="42" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#f4f1ea">SID — Custom Biped Robot</text>
+
+    <!-- Description -->
+    <text x="42" y="138" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" fill="#b3afa6">Physics-stepped, actuator-driven MuJoCo digital twin inspired by compact character</text>
+    <text x="42" y="166" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" fill="#b3afa6">robots: corrected 1:1 gear model (18 actuators), CPG gait, navigation &amp; eye/head prototype.</text>
+
+    <!-- Chips -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600">
+      <rect x="42" y="186" width="90" height="28" rx="6" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+      <text x="87" y="205" text-anchor="middle" fill="#b3afa6">MuJoCo</text>
+
+      <rect x="142" y="186" width="122" height="28" rx="6" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+      <text x="203" y="205" text-anchor="middle" fill="#b3afa6">Python / uv</text>
+
+      <rect x="274" y="186" width="136" height="28" rx="6" fill="#1c1c22" stroke="#2a2a33" stroke-width="1"/>
+      <text x="342" y="205" text-anchor="middle" fill="#b3afa6">1:1 Gear XML</text>
+
+      <rect x="420" y="186" width="248" height="28" rx="6" fill="#ff5c3522" stroke="#ff5c3570" stroke-width="1"/>
+      <text x="544" y="205" text-anchor="middle" fill="#ff5c35">Jetson + STM32 (planned)</text>
+    </g>
+
+    <!-- Minimal geometric kinematic emblem on right -->
+    <g transform="translate(1030, 120)">
+      <circle r="76" fill="#0f0f13" stroke="#3f3f4a" stroke-width="1.2"/>
+      <circle r="54" fill="none" stroke="#33333d" stroke-width="1" stroke-dasharray="3 5"/>
+      <!-- Minimal abstract biped joint linkage glyph -->
+      <rect x="-24" y="-40" width="48" height="24" rx="6" fill="#ff5c3522" stroke="#ff5c35" stroke-width="2"/>
+      <circle cx="-10" cy="-28" r="3.5" fill="#f4f1ea"/>
+      <circle cx="10" cy="-28" r="3.5" fill="#f4f1ea"/>
+      <line x1="0" y1="-16" x2="0" y2="2" stroke="#f4f1ea" stroke-width="2.2"/>
+      <line x1="-18" y1="2" x2="18" y2="2" stroke="#f4f1ea" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="-14" y1="2" x2="-22" y2="26" stroke="#b3afa6" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="-22" y1="26" x2="-12" y2="48" stroke="#ff5c35" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="14" y1="2" x2="22" y2="26" stroke="#b3afa6" stroke-width="2.4" stroke-linecap="round"/>
+      <line x1="22" y1="26" x2="12" y2="48" stroke="#ff5c35" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="-22" cy="26" r="4" fill="#0c0c0e" stroke="#f4f1ea" stroke-width="1.8"/>
+      <circle cx="22" cy="26" r="4" fill="#0c0c0e" stroke="#f4f1ea" stroke-width="1.8"/>
+    </g>
+
+    <!-- Bottom bar -->
+    <line x1="0" y1="228" x2="1200" y2="228" stroke="#23232b" stroke-width="1"/>
+    <circle cx="48" cy="252" r="6" fill="#f4a261"/>
+    <text x="64" y="257" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="700" fill="#f4f1ea">Python</text>
+    <text x="136" y="257" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#7b7871">PRIVATE · SIMULATION ONLY (NOT HARDWARE-CERTIFIED)</text>
+    <text x="1162" y="257" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="700" fill="#ff5c35">ACTIVE RESEARCH</text>
+  </g>
+  <path d="M 18 0.75 H 1167.7 L 1199.25 32.3 V 258 A 17.25 17.25 0 0 1 1182 275.25 H 18 A 17.25 17.25 0 0 1 0.75 258 V 18 A 17.25 17.25 0 0 1 18 0.75 Z" fill="none" stroke="#2a2a33" stroke-width="1.5"/>
+</svg>
