@@ -55,11 +55,13 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-carebeacon-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-carebeacon-light.svg">
-  <img alt="CareBeacon — Assistive IoT Tracker" src="./assets/work-carebeacon-dark.svg" width="100%">
-</picture>
+<a href="https://github.com/sanskarGupta23/CareBeacon">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-carebeacon-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-carebeacon-light.svg">
+    <img alt="CareBeacon — Assistive IoT Tracker (Still working on it)" src="./assets/work-carebeacon-dark.svg" width="100%">
+  </picture>
+</a>
 
 <br/><br/>
 
