@@ -78,6 +78,14 @@
 
 <br/><br/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-matrix-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-matrix-light.svg">
+  <img alt="Contribution Matrix snapshot (2025-12-28 to 2026-12-27): 54 contributions across 16 active days, longest streak 2 days, peak day 12 commits." src="./assets/activity-matrix-dark.svg" width="100%">
+</picture>
+
+<br/><br/>
+
 <!-- FOOTER -->
 <a href="#top">
   <picture>
