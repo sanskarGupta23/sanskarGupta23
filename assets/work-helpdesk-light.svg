@@ -21,8 +21,8 @@
       <path d="M14 39.5 L31 48 L48 39.5" fill="none" stroke="#e04826" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
 
-    <text x="32" y="132" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#4a4741">Ticket management system with REST API, MVC</text>
-    <text x="32" y="157" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#4a4741">dashboard, EF Core, SQL Server &amp; xUnit tests.</text>
+    <text x="32" y="132" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#4a4741">Coursework full-stack ticket system: REST API, MVC</text>
+    <text x="32" y="157" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#4a4741">dashboard, EF Core, SQL Server &amp; xUnit/Moq tests.</text>
 
     <rect x="32" y="176" width="68" height="28" rx="6" fill="#e3ddd0" stroke="#c5bfb0" stroke-width="1"/><text x="66.0" y="195" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="600" fill="#4a4741">.NET 8</text>
     <rect x="108" y="176" width="76" height="28" rx="6" fill="#e3ddd0" stroke="#c5bfb0" stroke-width="1"/><text x="146.0" y="195" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="600" fill="#4a4741">EF CORE</text>

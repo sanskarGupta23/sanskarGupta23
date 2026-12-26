@@ -6,13 +6,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Sanskar Gupta — ECE Engineer & Robotics Builder" src="./assets/hero-dark.svg" width="100%">
+  <img alt="Sanskar Gupta — Electronics & Communication Engineering (VIT Bhopal University). Building robots, embedded prototypes & testable hardware-first systems." src="./assets/hero-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
 
 <!-- ACTION STRIP (no table borders!) -->
-<a href="mailto:sanskargupta2302@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg"><img alt="Email" src="./assets/link-email-dark.svg" width="24%"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/sanskar-gupta-6a980221a/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg"><img alt="LinkedIn" src="./assets/link-linkedin-dark.svg" width="24%"></picture></a>&nbsp;<a href="https://github.com/sanskarGupta23"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg"><img alt="GitHub" src="./assets/link-github-dark.svg" width="24%"></picture></a>&nbsp;<a href="#work"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-work-light.svg"><img alt="Projects" src="./assets/link-work-dark.svg" width="24%"></picture></a>
+<a href="mailto:sanskargupta2302@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg"><img alt="Email Sanskar Gupta at sanskargupta2302@gmail.com" src="./assets/link-email-dark.svg" width="24%"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/sanskar-gupta-6a980221a/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg"><img alt="Sanskar Gupta on LinkedIn" src="./assets/link-linkedin-dark.svg" width="24%"></picture></a>&nbsp;<a href="https://github.com/sanskarGupta23"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg"><img alt="Sanskar Gupta on GitHub (@sanskarGupta23)" src="./assets/link-github-dark.svg" width="24%"></picture></a>&nbsp;<a href="#work"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-work-light.svg"><img alt="Jump to selected builds" src="./assets/link-work-dark.svg" width="24%"></picture></a>
 
 <br/><br/>
 
@@ -28,7 +28,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-bento-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/about-bento-light.svg">
-  <img alt="About Sanskar Gupta and workflow" src="./assets/about-bento-dark.svg" width="100%">
+  <img alt="About Sanskar Gupta — Hardware-first engineering, robotics, embedded electronics, control, and simulation workflow tools (MuJoCo, SciPy, ESP32, Python, uv, WSL, CAD/STEP)." src="./assets/about-bento-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
@@ -46,12 +46,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/work-robotics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/work-robotics-light.svg">
-  <img alt="Custom Biped Robot — Private Robotics Project" src="./assets/work-robotics-dark.svg" width="100%">
+  <img alt="Custom Biped Robot — Private active robotics simulation in MuJoCo using Python/uv and control loops; simulation-only, not hardware-certified." src="./assets/work-robotics-dark.svg" width="100%">
 </picture>
 
 <br/>
 
-<a href="https://github.com/sanskarGupta23/ADCTIR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-adctir-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-adctir-light.svg"><img alt="ADCTIR" src="./assets/work-adctir-dark.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/sanskarGupta23/Help-desk-Management-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-helpdesk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-helpdesk-light.svg"><img alt="Help Desk Management" src="./assets/work-helpdesk-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/sanskarGupta23/ADCTIR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-adctir-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-adctir-light.svg"><img alt="ADCTIR — Group project (requirements and RAG docs). Chrome MV3 extension and ASP.NET Core threat-analysis API." src="./assets/work-adctir-dark.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/sanskarGupta23/Help-desk-Management-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-helpdesk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/work-helpdesk-light.svg"><img alt="Help Desk Management — Coursework ASP.NET Core Web API, MVC dashboard, EF Core, SQL Server, and xUnit/Moq tests." src="./assets/work-helpdesk-dark.svg" width="49%"></picture></a>
 
 <br/>
 
@@ -59,7 +59,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-carebeacon-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/work-carebeacon-light.svg">
-    <img alt="CareBeacon — Assistive IoT Tracker (Still working on it)" src="./assets/work-carebeacon-dark.svg" width="100%">
+    <img alt="CareBeacon — Public IoT tracker repo using VVM601 (ESP32-S3 + Quectel EC200U). USB dev software published; hardware assembly in progress." src="./assets/work-carebeacon-dark.svg" width="100%">
   </picture>
 </a>
 
@@ -74,15 +74,7 @@
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="GitHub Snapshot" src="./assets/stats-dark.svg" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img alt="Public Repository Languages" src="./assets/langs-dark.svg" width="49%"></picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake.svg">
-  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake-dark.svg" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="GitHub Snapshot (December 2026): 4 public repos (including profile repo), 1 private repo, 3 followers, joined 2023" src="./assets/stats-dark.svg" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img alt="Public repository snapshot (December 2026): C# 58.9%, HTML 19.9%, C++ 11.1%, JavaScript 6.6%, CSS 3.2%, C 0.4%" src="./assets/langs-dark.svg" width="49%"></picture>
 
 <br/><br/>
 
@@ -96,3 +88,17 @@
 </a>
 
 </div>
+
+<details>
+  <summary><sub>Accessible text summary (profile &amp; projects)</sub></summary>
+
+**Sanskar Gupta** — Electronics &amp; Communication Engineering (VIT Bhopal University). Hardware-first engineering focused on robotics, embedded electronics, control, and practical prototyping.
+
+- **Custom Biped Robot (Private, Simulation Only):** Actuator-driven, physics-stepped locomotion and control simulation in MuJoCo (Python / uv). Active private R&amp;D; not hardware-certified.
+- **[ADCTIR](https://github.com/sanskarGupta23/ADCTIR) (Public, Group Project):** Requirements and RAG documentation contribution. Chrome MV3 extension and ASP.NET Core (.NET 9) threat-analysis API with 0–100 risk scoring.
+- **[Help Desk Management](https://github.com/sanskarGupta23/Help-desk-Management-) (Public, Coursework):** ASP.NET Core (.NET 8) REST API and MVC ticket dashboard with EF Core, SQL Server, and xUnit/Moq unit tests.
+- **[CareBeacon](https://github.com/sanskarGupta23/CareBeacon) (Public, In Progress):** Assistive IoT tracker on VVM601 (ESP32-S3 + Quectel EC200U). USB development firmware published; hardware assembly and end-to-end validation are still in progress.
+
+**Links:** [Email](mailto:sanskargupta2302@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanskar-gupta-6a980221a/) · [GitHub](https://github.com/sanskarGupta23)
+
+</details>

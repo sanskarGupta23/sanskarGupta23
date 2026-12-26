@@ -8,12 +8,12 @@
     <rect width="1200" height="278" fill="#ece8de"/>
     <line x1="696" y1="0" x2="696" y2="278" stroke="#c5bfb0" stroke-width="1.5"/>
 
-    <!-- Left: honest engineering note -->
-    <text x="42" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#e04826">ABOUT // NOT A PURE SOFTWARE DEV</text>
+    <!-- Left: positive hardware-first engineering note -->
+    <text x="42" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#e04826">ABOUT // HARDWARE-FIRST ENGINEERING</text>
     <text x="42" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#141416">I build real mechanisms, test</text>
     <text x="42" y="134" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.6" fill="#141416">them in physics &amp; iterate<tspan fill="#e04826">.</tspan></text>
 
-    <text x="42" y="182" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#4a4741">ECE student/early-career engineer from VIT Bhopal University focused</text>
+    <text x="42" y="182" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#4a4741">Electronics &amp; Communication Engineering (VIT Bhopal University) — focused</text>
     <text x="42" y="210" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" fill="#4a4741">on robotics, embedded electronics, control &amp; practical prototyping.</text>
     <text x="42" y="242" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" fill="#747067">RULE: SEPARATE VERIFIED EVIDENCE FROM ASSUMPTIONS &amp; PLANS.</text>
 
