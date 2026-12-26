@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Sanskar Gupta — Developer Portfolio">
+  <defs>
+    <radialGradient id="g1-light" cx="82%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#e04826" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#e04826" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#e04826" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-light" cx="15%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#141416" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#141416" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141416" stop-opacity="0.06"/>
+      <stop offset="45%" stop-color="#141416" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#e04826" stop-opacity="0.05"/>
+    </linearGradient>
+    <pattern id="dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.95" fill="#c2bcad" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="fade-dots-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.06"/>
+      <stop offset="42%" stop-color="#fff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0.85"/>
+    </linearGradient>
+    <mask id="m-dots-light">
+      <rect width="1200" height="360" fill="url(#fade-dots-light)"/>
+    </mask>
+    <clipPath id="clip-hero-light">
+      <path d="M 18 0 H 1168 L 1200 32 V 342 A 18 18 0 0 1 1182 360 H 18 A 18 18 0 0 1 0 342 V 18 A 18 18 0 0 1 18 0 Z"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-hero-light)">
+    <rect width="1200" height="360" fill="#f5f2eb"/>
+    <rect width="1200" height="360" fill="url(#g1-light)"/>
+    <rect width="1200" height="360" fill="url(#g2-light)"/>
+    <rect width="1200" height="360" fill="url(#sheen-light)"/>
+    <rect width="1200" height="360" fill="url(#dots-light)" mask="url(#m-dots-light)"/>
+
+    <!-- Top architectural bar -->
+    <line x1="0" y1="52" x2="1200" y2="52" stroke="#d6d0c3" stroke-width="1"/>
+    <rect x="44" y="21" width="8" height="8" fill="#e04826"/>
+    <text x="62" y="29.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#504e48">PORTFOLIO // EDITION 2026</text>
+    <text x="1126" y="29.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.2" fill="#7d7970">BHOPAL, IN · VIT '27</text>
+
+    <!-- Sculptural geometric poster art (right side) -->
+    <g transform="translate(932, 168)">
+      <!-- Outer hairline rings -->
+      <circle r="138" fill="none" stroke="#c4beaf" stroke-width="1" stroke-dasharray="3 6"/>
+      <circle r="108" fill="none" stroke="#c4beaf" stroke-width="1.2"/>
+      <circle r="76" fill="#ece8de" fill-opacity="0.7" stroke="#9f998a" stroke-width="1.2"/>
+
+      <!-- Diagonal architectural cut bars -->
+      <line x1="-130" y1="88" x2="130" y2="-88" stroke="#9f998a" stroke-width="1" opacity="0.65"/>
+      <line x1="-96" y1="112" x2="112" y2="-96" stroke="#c4beaf" stroke-width="1" opacity="0.45"/>
+
+      <!-- Bold signature vermilion arc (slow subtle spin) -->
+      <g>
+        <path d="M 0 -108 A 108 108 0 0 1 102 -34" fill="none" stroke="#e04826" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 0 108 A 108 108 0 0 1 -68 84" fill="none" stroke="#141416" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="38s" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Offset inner geometric monogram cube -->
+      <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="none" stroke="#141416" stroke-width="1.6" opacity="0.82"/>
+      <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="#e048261a" stroke="#e04826" stroke-width="1.4"/>
+      <text x="0" y="6" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#141416">SG</text>
+
+      <!-- Accent crosshair ticks -->
+      <line x1="-152" y1="0" x2="-122" y2="0" stroke="#e04826" stroke-width="1.5"/>
+      <line x1="122" y1="0" x2="152" y2="0" stroke="#9f998a" stroke-width="1.2"/>
+      <circle cx="108" cy="0" r="3.5" fill="#e04826"/>
+    </g>
+
+    <!-- Display name (bold tight editorial typography) -->
+    <text x="44" y="148" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#141416">Sanskar</text>
+    <text x="44" y="216" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#141416">Gupta<tspan fill="#e04826">.</tspan></text>
+
+    <!-- Concise punchy intro -->
+    <text x="46" y="256" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#504e48">Building practical software, reliable backends &amp; connected systems.</text>
+
+    <!-- Integrated bottom spec bar -->
+    <line x1="0" y1="288" x2="1200" y2="288" stroke="#d6d0c3" stroke-width="1"/>
+
+    <!-- Cell 1 -->
+    <text x="44" y="314" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#7d7970">HANDLE</text>
+    <text x="44" y="338" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#141416">@sanskarGupta23</text>
+    <line x1="258" y1="288" x2="258" y2="360" stroke="#d6d0c3" stroke-width="1"/>
+
+    <!-- Cell 2 -->
+    <text x="284" y="314" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#7d7970">REPOSITORIES</text>
+    <text x="284" y="338" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#141416">04 <tspan fill="#7d7970" font-weight="400">/ 03 PUBLIC</tspan></text>
+    <line x1="490" y1="288" x2="490" y2="360" stroke="#d6d0c3" stroke-width="1"/>
+
+    <!-- Cell 3 -->
+    <text x="516" y="314" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#7d7970">PRIMARY STACK</text>
+    <text x="516" y="338" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#141416">C# · .NET · Python</text>
+    <line x1="772" y1="288" x2="772" y2="360" stroke="#d6d0c3" stroke-width="1"/>
+
+    <!-- Cell 4 -->
+    <text x="798" y="314" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#7d7970">STATUS</text>
+    <circle cx="803" cy="333.5" r="4" fill="#e04826">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="816" y="338" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="600" fill="#141416">BUILDING &amp; LEARNING</text>
+
+    <!-- Corner registration mark -->
+    <path d="M 1168 0 L 1200 32" fill="none" stroke="#e04826" stroke-width="2"/>
+  </g>
+
+  <path d="M 18 0.75 H 1167.7 L 1199.25 32.3 V 342 A 17.25 17.25 0 0 1 1182 359.25 H 18 A 17.25 17.25 0 0 1 0.75 342 V 18 A 17.25 17.25 0 0 1 18 0.75 Z" fill="none" stroke="#c9c3b5" stroke-width="1.5"/>
+</svg>

@@ -1,57 +1,104 @@
+<a id="top"></a>
+
 <div align="center">
 
+<!-- HERO -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Sanskar Gupta — Electronics & Communication Engineering" src="./assets/banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Sanskar Gupta — Portfolio Edition 2026" src="./assets/hero-dark.svg" width="100%">
+</picture>
+
+<br/>
+
+<!-- ACTION STRIP -->
+<table width="100%" cellspacing="0" cellpadding="4">
+  <tr>
+    <td width="25%" align="center">
+      <a href="mailto:sanskargupta2302@gmail.com">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg">
+          <img alt="Email" src="./assets/link-email-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://www.linkedin.com/in/sanskar-gupta-6a980221a/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg">
+          <img alt="LinkedIn" src="./assets/link-linkedin-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="https://github.com/sanskarGupta23">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg">
+          <img alt="GitHub" src="./assets/link-github-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="25%" align="center">
+      <a href="#work">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/link-work-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/link-work-light.svg">
+          <img alt="Projects" src="./assets/link-work-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- 01 // PROFILE & STACK -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-profile-light.svg">
+  <img alt="01 Profile & Stack" src="./assets/sec-profile-dark.svg" width="100%">
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-bento-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-bento-light.svg">
+  <img alt="About Sanskar Gupta and capabilities" src="./assets/about-bento-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
 
-<a href="mailto:sanskargupta2302@gmail.com">
-  <img src="https://img.shields.io/badge/Email-sanskargupta2302%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=e6edf3&labelColor=0d1117" alt="Email">
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sanskar-gupta-6a980221a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Sanskar%20Gupta-161b22?style=flat-square&labelColor=0d1117" alt="LinkedIn">
-</a>
-&nbsp;
-<a href="https://github.com/sanskarGupta23">
-  <img src="https://img.shields.io/badge/GitHub-%40sanskarGupta23-161b22?style=flat-square&logo=github&logoColor=e6edf3&labelColor=0d1117" alt="GitHub">
-</a>
-
-</div>
+<!-- 02 // SELECTED WORK -->
+<a id="work"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-work-light.svg">
+  <img alt="02 Selected Work" src="./assets/sec-work-dark.svg" width="100%">
+</picture>
 
 <br/>
 
-### About
-
-Electronics & Communication Engineering undergraduate at **VIT Bhopal University** *(expected 2027)*. I enjoy building practical systems across embedded hardware, backend APIs, and tooling—learning by shipping real projects rather than just tutorials.
-
-- **Currently focused on:** ASP.NET Core backends, explainable security tooling, and Python/robotics experiments.
-- **Core interests:** Embedded systems (ESP32), REST APIs, clean architecture, and automated testing.
-
-<br/>
-
-### Featured Projects
-
-<table>
+<table width="100%" cellspacing="0" cellpadding="5">
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/sanskarGupta23/ADCTIR">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-adctir-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/project-adctir-light.svg">
-          <img alt="ADCTIR" src="./assets/project-adctir-dark.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/work-adctir-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/work-adctir-light.svg">
+          <img alt="ADCTIR" src="./assets/work-adctir-dark.svg" width="100%">
         </picture>
       </a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sanskarGupta23/Help-desk-Management-">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-helpdesk-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/project-helpdesk-light.svg">
-          <img alt="Help Desk Management" src="./assets/project-helpdesk-dark.svg" width="100%">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/work-helpdesk-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/work-helpdesk-light.svg">
+          <img alt="Help Desk Management" src="./assets/work-helpdesk-dark.svg" width="100%">
         </picture>
       </a>
     </td>
@@ -59,9 +106,9 @@ Electronics & Communication Engineering undergraduate at **VIT Bhopal University
   <tr>
     <td colspan="2">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/project-robotics-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/project-robotics-light.svg">
-        <img alt="Open Duck Playground — Private Repository" src="./assets/project-robotics-dark.svg" width="100%">
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/work-duck-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/work-duck-light.svg">
+        <img alt="Open Duck Playground — Private Workspace" src="./assets/work-duck-dark.svg" width="100%">
       </picture>
     </td>
   </tr>
@@ -69,44 +116,51 @@ Electronics & Communication Engineering undergraduate at **VIT Bhopal University
 
 <br/>
 
-### Tech Stack
-
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **Embedded & Cloud** | ![ESP32](https://img.shields.io/badge/ESP32-21262d?style=flat-square&logo=espressif&logoColor=e6edf3) ![Firebase](https://img.shields.io/badge/Firebase-21262d?style=flat-square&logo=firebase&logoColor=e6edf3) |
-| **Backend & Web** | ![C#](https://img.shields.io/badge/C%23-21262d?style=flat-square) ![.NET](https://img.shields.io/badge/.NET%208%2F9-21262d?style=flat-square&logo=dotnet&logoColor=e6edf3) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-21262d?style=flat-square&logo=dotnet&logoColor=58a6ff) ![EF Core](https://img.shields.io/badge/EF%20Core-21262d?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL%20Server-21262d?style=flat-square) ![Chrome MV3](https://img.shields.io/badge/Chrome%20MV3-21262d?style=flat-square&logo=googlechrome&logoColor=e6edf3) |
-| **Languages & Testing** | ![Python](https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=e6edf3) ![SQL](https://img.shields.io/badge/SQL-21262d?style=flat-square) ![xUnit](https://img.shields.io/badge/xUnit-21262d?style=flat-square) ![Moq](https://img.shields.io/badge/Moq-21262d?style=flat-square) ![Git](https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=e6edf3) |
+<!-- 03 // ACTIVITY & PULSE -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-activity-light.svg">
+  <img alt="03 Activity & Pulse" src="./assets/sec-activity-dark.svg" width="100%">
+</picture>
 
 <br/>
 
-### Activity
+<table width="100%" cellspacing="0" cellpadding="5">
+  <tr>
+    <td width="56%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sanskarGupta23&show_icons=true&bg_color=141418&border_color=27272e&title_color=ff5c35&text_color=f4f1ea&icon_color=ff5c35&border_radius=14">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sanskarGupta23&show_icons=true&bg_color=ece8de&border_color=c9c3b5&title_color=e04826&text_color=141416&icon_color=e04826&border_radius=14">
+        <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=sanskarGupta23&show_icons=true&bg_color=141418&border_color=27272e&title_color=ff5c35&text_color=f4f1ea&icon_color=ff5c35&border_radius=14" width="100%">
+      </picture>
+    </td>
+    <td width="44%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarGupta23&layout=compact&bg_color=141418&border_color=27272e&title_color=ff5c35&text_color=f4f1ea&border_radius=14">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarGupta23&layout=compact&bg_color=ece8de&border_color=c9c3b5&title_color=e04826&text_color=141416&border_radius=14">
+        <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarGupta23&layout=compact&bg_color=141418&border_color=27272e&title_color=ff5c35&text_color=f4f1ea&border_radius=14" width="100%">
+      </picture>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake.svg">
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake-dark.svg" width="100%">
+</picture>
+
+<br/><br/>
+
+<!-- FOOTER -->
+<a href="#top">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sanskarGupta23&show_icons=true&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=64748b&border_radius=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sanskarGupta23&show_icons=true&bg_color=f6f8fa&border_color=d0d7de&title_color=0969da&text_color=24292f&icon_color=64748b&border_radius=12">
-    <img alt="Sanskar's GitHub Stats" height="165" src="https://github-readme-stats.vercel.app/api?username=sanskarGupta23&show_icons=true&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&icon_color=64748b&border_radius=12">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img alt="Sanskar Gupta — Back to top" src="./assets/footer-dark.svg" width="100%">
   </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarGupta23&layout=compact&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&border_radius=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarGupta23&layout=compact&bg_color=f6f8fa&border_color=d0d7de&title_color=0969da&text_color=24292f&border_radius=12">
-    <img alt="Top Languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanskarGupta23&layout=compact&bg_color=161b22&border_color=30363d&title_color=58a6ff&text_color=c9d1d9&border_radius=12">
-  </picture>
+</a>
+
 </div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake.svg">
-    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/sanskarGupta23/sanskarGupta23/output/github-snake.svg" width="100%">
-  </picture>
-</div>
-
-<br/>
-
-<p align="center">
-  <sub>Built with clean Markdown &amp; custom dual-theme SVGs · © Sanskar Gupta</sub>
-</p>

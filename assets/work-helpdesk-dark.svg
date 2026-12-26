@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="248" viewBox="0 0 590 248" role="img" aria-label="Help Desk">
+  <defs>
+    <clipPath id="wc-02-dark">
+      <path d="M 16 0 H 566 L 590 24 V 232 A 16 16 0 0 1 574 248 H 16 A 16 16 0 0 1 0 232 V 16 A 16 16 0 0 1 16 0 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#wc-02-dark)">
+    <rect width="590" height="248" fill="#141418"/>
+    <rect x="0" y="0" width="4" height="248" fill="#ff5c35"/>
+    <path d="M 566 0 L 590 24" stroke="#ff5c35" stroke-width="2" fill="none"/>
+
+    <!-- Index & label -->
+    <text x="32" y="42" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#ff5c35">NO. 02</text>
+    <text x="90" y="42" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="1" fill="#6e6c66">// WEB API · MVC</text>
+
+    <!-- Title -->
+    <text x="32" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.8" fill="#f4f1ea">Help Desk</text>
+
+    <!-- Emblem -->
+    <g transform="translate(500, 34)">
+      <rect width="58" height="58" rx="12" fill="#1b1b21" stroke="#3a3a44" stroke-width="1.2"/>
+      <path d="M29 15 L45 23 L29 31 L13 23 Z" fill="none" stroke="#f4f1ea" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M13 30 L29 38 L45 30" fill="none" stroke="#a3a098" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M13 37 L29 45 L45 37" fill="none" stroke="#ff5c35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Description -->
+    <text x="32" y="118" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#a3a098">Full-stack ticket management system with REST API,</text>
+    <text x="32" y="139" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#a3a098">MVC dashboard, repository pattern &amp; unit tests.</text>
+
+    <!-- Stack chips -->
+    <rect x="32" y="156" width="62" height="24" rx="5" fill="#1b1b21" stroke="#27272e" stroke-width="1"/><text x="63.0" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="500" fill="#a3a098">.NET 8</text>
+    <rect x="102" y="156" width="68" height="24" rx="5" fill="#1b1b21" stroke="#27272e" stroke-width="1"/><text x="136.0" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="500" fill="#a3a098">EF CORE</text>
+    <rect x="178" y="156" width="90" height="24" rx="5" fill="#1b1b21" stroke="#27272e" stroke-width="1"/><text x="223.0" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="500" fill="#a3a098">SQL SERVER</text>
+    <rect x="276" y="156" width="54" height="24" rx="5" fill="#1b1b21" stroke="#27272e" stroke-width="1"/><text x="303.0" y="172" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="500" fill="#a3a098">xUnit</text>
+
+    <!-- Bottom bar -->
+    <line x1="0" y1="198" x2="590" y2="198" stroke="#222228" stroke-width="1"/>
+    <circle cx="38" cy="223" r="5" fill="#52b788"/>
+    <text x="51" y="227.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" fill="#f4f1ea">C#</text>
+    <text x="108" y="227.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" fill="#6e6c66">PUBLIC</text>
+    <text x="556" y="227.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#ff5c35">OPEN REPO &#8599;</text>
+  </g>
+  <path d="M 16 0.75 H 565.7 L 589.25 24.3 V 232 A 15.25 15.25 0 0 1 574 247.25 H 16 A 15.25 15.25 0 0 1 0.75 232 V 16 A 15.25 15.25 0 0 1 16 0.75 Z" fill="none" stroke="#27272e" stroke-width="1.5"/>
+</svg>

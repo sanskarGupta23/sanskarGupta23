@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="About and capabilities">
+  <defs>
+    <clipPath id="ab-light">
+      <rect width="1200" height="224" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ab-light)">
+    <rect width="1200" height="224" fill="#ece8de"/>
+    <line x1="726" y1="0" x2="726" y2="224" stroke="#c9c3b5" stroke-width="1.25"/>
+
+    <!-- Left: Editorial bio -->
+    <text x="40" y="42" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#e04826">PROFILE NOTE</text>
+    <text x="40" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#141416">I like turning rough ideas into</text>
+    <text x="40" y="116" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#141416">working software and systems<tspan fill="#e04826">.</tspan></text>
+
+    <text x="40" y="156" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#504e48">Undergraduate at VIT Bhopal University (expected 2027), exploring full-stack</text>
+    <text x="40" y="180" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#504e48">backends, browser security tooling, connected devices &amp; robotics by shipping.</text>
+
+    <!-- Right: Capability spec table -->
+    <rect x="726" y="0" width="474" height="224" fill="#f9f7f2" fill-opacity="0.55"/>
+    <text x="760" y="42" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#7d7970">STACK &amp; CAPABILITIES</text>
+
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12.5">
+      <text x="760" y="80" fill="#7d7970">BACKEND</text>
+      <line x1="836" y1="76" x2="940" y2="76" stroke="#c9c3b5" stroke-width="1" stroke-dasharray="2 4"/>
+      <text x="1160" y="80" text-anchor="end" font-weight="600" fill="#141416">C# · ASP.NET Core</text>
+
+      <text x="760" y="112" fill="#7d7970">DATA</text>
+      <line x1="808" y1="108" x2="940" y2="108" stroke="#c9c3b5" stroke-width="1" stroke-dasharray="2 4"/>
+      <text x="1160" y="112" text-anchor="end" font-weight="600" fill="#141416">EF Core · SQL Server</text>
+
+      <text x="760" y="144" fill="#7d7970">SCRIPTS</text>
+      <line x1="832" y1="140" x2="940" y2="140" stroke="#c9c3b5" stroke-width="1" stroke-dasharray="2 4"/>
+      <text x="1160" y="144" text-anchor="end" font-weight="600" fill="#141416">Python · Chrome MV3</text>
+
+      <text x="760" y="176" fill="#7d7970">CLOUD / IOT</text>
+      <line x1="860" y1="172" x2="940" y2="172" stroke="#c9c3b5" stroke-width="1" stroke-dasharray="2 4"/>
+      <text x="1160" y="176" text-anchor="end" font-weight="600" fill="#141416">ESP32 · Firebase</text>
+    </g>
+
+    <line x1="760" y1="194" x2="1160" y2="194" stroke="#d6d0c3" stroke-width="1"/>
+    <text x="760" y="212" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#7d7970">TESTING: xUnit · Moq</text>
+    <text x="1160" y="212" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#e04826">VCS: GIT / GITHUB</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="222.5" rx="15.5" fill="none" stroke="#c9c3b5" stroke-width="1.5"/>
+</svg>
