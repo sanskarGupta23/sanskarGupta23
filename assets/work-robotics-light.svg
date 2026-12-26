@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-label="SID — Custom biped robot digital twin">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-label="Custom Biped Robot — Private robotics simulation">
   <defs>
-    <radialGradient id="sid-g-light" cx="88%" cy="45%" r="36%">
+    <radialGradient id="rob-g-light" cx="88%" cy="45%" r="36%">
       <stop offset="0%" stop-color="#e04826" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#e04826" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="sid-c-light">
+    <clipPath id="rob-c-light">
       <path d="M 18 0 H 1168 L 1200 32 V 258 A 18 18 0 0 1 1182 276 H 18 A 18 18 0 0 1 0 258 V 18 A 18 18 0 0 1 18 0 Z"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#sid-c-light)">
+  <g clip-path="url(#rob-c-light)">
     <rect width="1200" height="276" fill="#ece8de"/>
-    <rect width="1200" height="276" fill="url(#sid-g-light)"/>
+    <rect width="1200" height="276" fill="url(#rob-g-light)"/>
     <rect x="0" y="0" width="6" height="276" fill="#e04826"/>
     <path d="M 1168 0 L 1200 32" stroke="#e04826" stroke-width="2.5" fill="none"/>
 
     <!-- Index row -->
     <text x="42" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#e04826">NO. 01</text>
-    <text x="116" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="1" fill="#747067">// FLAGSHIP BUILD · PRIVATE REPO (Open_Duck_Playground)</text>
+    <text x="116" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="1" fill="#747067">// PRIVATE PROJECT · ROBOTICS SIMULATION</text>
 
     <!-- Title -->
-    <text x="42" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#141416">SID — Custom Biped Robot</text>
+    <text x="42" y="96" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#141416">Custom Biped Robot</text>
 
     <!-- Description -->
-    <text x="42" y="138" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" fill="#4a4741">Physics-stepped, actuator-driven MuJoCo digital twin inspired by compact character</text>
-    <text x="42" y="166" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" fill="#4a4741">robots: corrected 1:1 gear model (18 actuators), CPG gait, navigation &amp; eye/head prototype.</text>
+    <text x="42" y="138" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" fill="#4a4741">Physics-stepped simulation, control &amp; locomotion research in MuJoCo.</text>
+    <text x="42" y="166" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" fill="#4a4741">Private active build — architecture and details kept under wraps.</text>
 
     <!-- Chips -->
     <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600">
@@ -33,11 +33,11 @@
       <rect x="142" y="186" width="122" height="28" rx="6" fill="#e3ddd0" stroke="#c5bfb0" stroke-width="1"/>
       <text x="203" y="205" text-anchor="middle" fill="#4a4741">Python / uv</text>
 
-      <rect x="274" y="186" width="136" height="28" rx="6" fill="#e3ddd0" stroke="#c5bfb0" stroke-width="1"/>
-      <text x="342" y="205" text-anchor="middle" fill="#4a4741">1:1 Gear XML</text>
+      <rect x="274" y="186" width="144" height="28" rx="6" fill="#e3ddd0" stroke="#c5bfb0" stroke-width="1"/>
+      <text x="346" y="205" text-anchor="middle" fill="#4a4741">Control Loops</text>
 
-      <rect x="420" y="186" width="248" height="28" rx="6" fill="#e048261a" stroke="#e0482666" stroke-width="1"/>
-      <text x="544" y="205" text-anchor="middle" fill="#e04826">Jetson + STM32 (planned)</text>
+      <rect x="428" y="186" width="146" height="28" rx="6" fill="#e048261a" stroke="#e0482666" stroke-width="1"/>
+      <text x="501" y="205" text-anchor="middle" fill="#e04826">Private R&amp;D</text>
     </g>
 
     <!-- Minimal geometric kinematic emblem on right -->

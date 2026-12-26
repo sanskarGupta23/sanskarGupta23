@@ -34,9 +34,9 @@
       <line x1="846" y1="163" x2="900" y2="163" stroke="#2a2a33" stroke-width="1" stroke-dasharray="2 5"/>
       <text x="1162" y="168" text-anchor="end" font-weight="700" fill="#f4f1ea">Python · uv · WSL</text>
 
-      <text x="732" y="206" fill="#7b7871">PLANNED HW</text>
-      <line x1="846" y1="201" x2="892" y2="201" stroke="#2a2a33" stroke-width="1" stroke-dasharray="2 5"/>
-      <text x="1162" y="206" text-anchor="end" font-weight="700" fill="#b3afa6">Jetson · STM32F407</text>
+      <text x="732" y="206" fill="#7b7871">EXPLORING</text>
+      <line x1="836" y1="201" x2="900" y2="201" stroke="#2a2a33" stroke-width="1" stroke-dasharray="2 5"/>
+      <text x="1162" y="206" text-anchor="end" font-weight="700" fill="#b3afa6">Control · Embedded AI</text>
     </g>
 
     <line x1="732" y1="228" x2="1162" y2="228" stroke="#23232b" stroke-width="1"/>

@@ -44,9 +44,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-sid-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-sid-light.svg">
-  <img alt="SID — Custom Biped Robot Digital Twin" src="./assets/work-sid-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-robotics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/work-robotics-light.svg">
+  <img alt="Custom Biped Robot — Private Robotics Project" src="./assets/work-robotics-dark.svg" width="100%">
 </picture>
 
 <br/>

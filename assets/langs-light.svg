@@ -38,7 +38,7 @@
 
     <line x1="32" y1="180" x2="558" y2="180" stroke="#d4cec0" stroke-width="1"/>
     <circle cx="38" cy="201" r="4.5" fill="#d97706"/>
-    <text x="52" y="205.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12" fill="#747067">PLUS PRIVATE SID REPO: <tspan fill="#4a4741" font-weight="600">Python · MuJoCo XML</tspan></text>
+    <text x="52" y="205.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12" fill="#747067">PLUS PRIVATE REPO: <tspan fill="#4a4741" font-weight="600">Python · MuJoCo</tspan></text>
   </g>
   <rect x="0.75" y="0.75" width="588.5" height="220.5" rx="15.5" fill="none" stroke="#c5bfb0" stroke-width="1.5"/>
 </svg>
