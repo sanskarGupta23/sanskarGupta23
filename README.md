@@ -63,6 +63,16 @@
   </picture>
 </a>
 
+<br/>
+
+<a href="https://github.com/sanskarGupta23/bionic-arm-prototype">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-bionic-arm-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-bionic-arm-light.svg">
+    <img alt="Bionic Arm Prototype — Public archived college hardware prototype featuring a cardboard multi-servo arm, Arduino Uno, PCA9685 PWM driver, and dual analog joysticks. Hardware docs and diagrams preserved; original firmware and CAD files unavailable." src="./assets/work-bionic-arm-dark.svg" width="100%">
+  </picture>
+</a>
+
 <br/><br/>
 
 <!-- 03 // ACTIVITY & SNAPSHOT -->
@@ -74,7 +84,7 @@
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="GitHub Snapshot (December 2026): 4 public repos (including profile repo), 1 private repo, 3 followers, joined 2023" src="./assets/stats-dark.svg" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img alt="Public repository snapshot (December 2026): C# 58.9%, HTML 19.9%, C++ 11.1%, JavaScript 6.6%, CSS 3.2%, C 0.4%" src="./assets/langs-dark.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="GitHub Snapshot (December 2026): 5 public repos (including profile repo), 1 private repo, 3 followers, joined 2023" src="./assets/stats-dark.svg" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img alt="Public repository snapshot (December 2026): C# 58.9%, HTML 19.9%, C++ 11.1%, JavaScript 6.6%, CSS 3.2%, C 0.4%" src="./assets/langs-dark.svg" width="49%"></picture>
 
 <br/><br/>
 
@@ -106,6 +116,7 @@
 - **[ADCTIR](https://github.com/sanskarGupta23/ADCTIR) (Public, Group Project):** Requirements and RAG documentation contribution. Chrome MV3 extension and ASP.NET Core (.NET 9) threat-analysis API with 0–100 risk scoring.
 - **[Help Desk Management](https://github.com/sanskarGupta23/Help-desk-Management-) (Public, Coursework):** ASP.NET Core (.NET 8) REST API and MVC ticket dashboard with EF Core, SQL Server, and xUnit/Moq unit tests.
 - **[CareBeacon](https://github.com/sanskarGupta23/CareBeacon) (Public, In Progress):** Assistive IoT tracker on VVM601 (ESP32-S3 + Quectel EC200U). USB development firmware published; hardware assembly and end-to-end validation are still in progress.
+- **[Bionic Arm Prototype](https://github.com/sanskarGupta23/bionic-arm-prototype) (Public, Archived Hardware Prototype):** Archived college hardware prototype featuring a cardboard multi-servo arm, Arduino Uno, PCA9685 PWM driver, and dual analog joysticks. Hardware documentation and diagrams preserved; original firmware and CAD files unavailable.
 
 **Links:** [Email](mailto:sanskargupta2302@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanskar-gupta-6a980221a/) · [GitHub](https://github.com/sanskarGupta23)
 
