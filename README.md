@@ -84,7 +84,7 @@
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="GitHub Snapshot (December 2026): 5 public repos (including profile repo), 1 private repo, 3 followers, joined 2023" src="./assets/stats-dark.svg" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img alt="Public repository snapshot (December 2026): C# 58.9%, HTML 19.9%, C++ 11.1%, JavaScript 6.6%, CSS 3.2%, C 0.4%" src="./assets/langs-dark.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="GitHub Snapshot (December 2026): 5 public repos (including profile repo), 1 private repo, 3 followers, joined 2023" src="./assets/stats-dark.svg" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img alt="Public project repositories language snapshot (December 2026, weighted by detected source bytes; profile and private repositories excluded): C# 40.2%, JavaScript 20.9%, HTML 13.9%, CSS 13.7%, C++ 9.5%, Other 1.9% (C 1.3%, Python 0.6%)." src="./assets/langs-dark.svg" width="49%"></picture>
 
 <br/><br/>
 
