@@ -12,7 +12,7 @@
 <br/><br/>
 
 <!-- ACTION STRIP (no table borders!) -->
-<a href="mailto:sanskargupta2302@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg"><img alt="Email Sanskar Gupta at sanskargupta2302@gmail.com" src="./assets/link-email-dark.svg" width="24%"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/sanskar-gupta-6a980221a/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg"><img alt="Sanskar Gupta on LinkedIn" src="./assets/link-linkedin-dark.svg" width="24%"></picture></a>&nbsp;<a href="https://github.com/sanskarGupta23"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg"><img alt="Sanskar Gupta on GitHub (@sanskarGupta23)" src="./assets/link-github-dark.svg" width="24%"></picture></a>&nbsp;<a href="#work"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-work-light.svg"><img alt="Jump to selected builds" src="./assets/link-work-dark.svg" width="24%"></picture></a>
+<a href="mailto:sanskargupta2302@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg"><img alt="Email Sanskar Gupta at sanskargupta2302@gmail.com" src="./assets/link-email-dark.svg" width="24%"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/sanskar-gupta-6a980221a/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg"><img alt="Sanskar Gupta on LinkedIn" src="./assets/link-linkedin-dark.svg" width="24%"></picture></a>&nbsp;<a href="https://sanskargupta23.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-portfolio-light.svg"><img alt="Portfolio — Live Engineering Website" src="./assets/link-portfolio-dark.svg" width="24%"></picture></a>&nbsp;<a href="#work"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-work-light.svg"><img alt="Jump to selected builds" src="./assets/link-work-dark.svg" width="24%"></picture></a>
 
 <br/><br/>
 
@@ -43,10 +43,20 @@
 
 <br/>
 
+<a href="https://sanskargupta23.github.io/Portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-portfolio-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-portfolio-light.svg">
+    <img alt="Personal Engineering Portfolio — Public editorial website spanning robotics, embedded IoT, AI systems, and hardware explorations (private source repository)." src="./assets/work-portfolio-dark.svg" width="100%">
+  </picture>
+</a>
+
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/work-robotics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/work-robotics-light.svg">
-  <img alt="Custom Biped Robot — Private active robotics simulation in MuJoCo using Python/uv and control loops; simulation-only, not hardware-certified." src="./assets/work-robotics-dark.svg" width="100%">
+  <img alt="Custom Bipedal Robotics — Private active robotics simulation in MuJoCo using Python/uv and control loops; simulation-only, not hardware-certified." src="./assets/work-robotics-dark.svg" width="100%">
 </picture>
 
 <br/>
@@ -84,14 +94,14 @@
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="GitHub Snapshot (December 2026): 5 public repos (including profile repo), 1 private repo, 3 followers, joined 2023" src="./assets/stats-dark.svg" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img alt="Public project repositories language snapshot (December 2026, weighted by detected source bytes; profile and private repositories excluded): C# 40.2%, JavaScript 20.9%, HTML 13.9%, CSS 13.7%, C++ 9.5%, Other 1.9% (C 1.3%, Python 0.6%)." src="./assets/langs-dark.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img alt="GitHub Snapshot (December 2026): 5 public repos (including profile repo), 2 private repos, 3 followers, joined 2023" src="./assets/stats-dark.svg" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img alt="Public project repositories language snapshot (December 2026, weighted by detected source bytes; profile and private repositories excluded): C# 40.2%, JavaScript 20.9%, HTML 13.9%, CSS 13.7%, C++ 9.5%, Other 1.9% (C 1.3%, Python 0.6%)." src="./assets/langs-dark.svg" width="49%"></picture>
 
 <br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-matrix-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-matrix-light.svg">
-  <img alt="Contribution Matrix (2025-12-28 to 2026-12-29, UTC): 83 contributions across 18 active days, longest streak 4 days, peak day 26 contributions." src="./assets/activity-matrix-dark.svg" width="100%">
+  <img alt="Contribution Matrix (2025-12-28 to 2026-12-29, UTC): 84 contributions across 18 active days, longest streak 4 days, peak day 26 contributions." src="./assets/activity-matrix-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
@@ -112,12 +122,13 @@
 
 **Sanskar Gupta** — Electronics &amp; Communication Engineering (VIT Bhopal University). Hardware-first engineering focused on robotics, embedded electronics, control, and practical prototyping.
 
-- **Custom Biped Robot (Private, Simulation Only):** Actuator-driven, physics-stepped locomotion and control simulation in MuJoCo (Python / uv). Active private R&amp;D; not hardware-certified.
+- **[Personal Engineering Portfolio](https://sanskargupta23.github.io/Portfolio/) (Public Website, Private Source):** Custom-designed personal website (React, TypeScript, Vite, Three.js) showcasing robotics, embedded electronics, IoT, AI systems, and hardware explorations.
+- **Custom Bipedal Robotics (Private R&amp;D, Simulation Only):** Actuator-driven, physics-stepped locomotion and control simulation in MuJoCo (Python / uv). Active private R&amp;D; not hardware-certified.
 - **[ADCTIR](https://github.com/sanskarGupta23/ADCTIR) (Public, Group Project):** Requirements and RAG documentation contribution. Chrome MV3 extension and ASP.NET Core (.NET 9) threat-analysis API with 0–100 risk scoring.
-- **[Help Desk Management](https://github.com/sanskarGupta23/Help-desk-Management-) (Public, Coursework):** ASP.NET Core (.NET 8) REST API and MVC ticket dashboard with EF Core, SQL Server, and xUnit/Moq unit tests.
-- **[CareBeacon](https://github.com/sanskarGupta23/CareBeacon) (Public, In Progress):** Assistive IoT tracker on VVM601 (ESP32-S3 + Quectel EC200U). USB development firmware published; hardware assembly and end-to-end validation are still in progress.
+- **[Help Desk Management](https://github.com/sanskarGupta23/Help-desk-Management-) (Public, Coursework):** ASP.NET Core (.NET 8) REST API and MVC ticket dashboard with EF Core, SQL Server, and 17 xUnit/Moq unit tests across 4 API &amp; MVC test suites.
+- **[CareBeacon](https://github.com/sanskarGupta23/CareBeacon) (Public, In Progress):** Assistive IoT tracker on VVM601 (ESP32-S3 + Quectel EC200U). USB development firmware and v6.1 Globe.gl dashboard published; hardware assembly and end-to-end validation are still in progress.
 - **[Bionic Arm Prototype](https://github.com/sanskarGupta23/bionic-arm-prototype) (Public, Archived Hardware Prototype):** Archived college hardware prototype featuring a cardboard multi-servo arm, Arduino Uno, PCA9685 PWM driver, and dual analog joysticks. Hardware documentation and diagrams preserved; original firmware and CAD files unavailable.
 
-**Links:** [Email](mailto:sanskargupta2302@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanskar-gupta-6a980221a/) · [GitHub](https://github.com/sanskarGupta23)
+**Links:** [Portfolio](https://sanskargupta23.github.io/Portfolio/) · [Email](mailto:sanskargupta2302@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanskar-gupta-6a980221a/) · [GitHub](https://github.com/sanskarGupta23)
 
 </details>
