@@ -91,7 +91,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-matrix-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity-matrix-light.svg">
-  <img alt="Contribution Matrix (2025-12-28 to 2026-12-28, UTC): 79 contributions across 17 active days, longest streak 3 days, peak day 26 contributions." src="./assets/activity-matrix-dark.svg" width="100%">
+  <img alt="Contribution Matrix (2025-12-28 to 2026-12-29, UTC): 83 contributions across 18 active days, longest streak 4 days, peak day 26 contributions." src="./assets/activity-matrix-dark.svg" width="100%">
 </picture>
 
 <br/><br/>
