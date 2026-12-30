@@ -247,13 +247,21 @@ def update_readme_alt(stats: dict[str, int | str]) -> bool:
         f"longest streak {stats['longest_streak']} {streak_unit}, "
         f"peak day {stats['peak_count']} {peak_unit}."
     )
+    cache_tag = f"{stats['end_date']}-{stats['total']}"
     updated, count = re.subn(
-        r'(<img\s+alt=")Contribution Matrix[^"]*("\s+src="\./assets/activity-matrix-dark\.svg")',
-        rf"\g<1>{new_alt}\g<2>",
+        r'(<img\s+alt=")Contribution Matrix[^"]*("\s+src="\./assets/activity-matrix-dark\.svg)(?:\?v=[^"]*)?(")',
+        rf"\g<1>{new_alt}\g<2>?v={cache_tag}\g<3>",
         original,
     )
     if count != 1:
         raise RuntimeError(f"Expected 1 Contribution Matrix img alt tag in README.md, matched {count}.")
+    updated, src_count = re.subn(
+        r'(srcset="\./assets/activity-matrix-(?:dark|light)\.svg)(?:\?v=[^"]*)?(")',
+        rf"\g<1>?v={cache_tag}\g<2>",
+        updated,
+    )
+    if src_count != 2:
+        raise RuntimeError(f"Expected 2 Contribution Matrix source srcset tags in README.md, matched {src_count}.")
     if updated != original:
         README_PATH.write_text(updated, encoding="utf-8", newline="\n")
         return True
