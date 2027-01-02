@@ -99,9 +99,9 @@
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-matrix-dark.svg?v=2027-01-01-121">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-matrix-light.svg?v=2027-01-01-121">
-  <img alt="Contribution Matrix (2025-12-28 to 2027-01-01, UTC): 121 contributions across 20 active days, longest streak 6 days, peak day 31 contributions." src="./assets/activity-matrix-dark.svg?v=2027-01-01-121" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-matrix-dark.svg?v=2027-01-02-129">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-matrix-light.svg?v=2027-01-02-129">
+  <img alt="Contribution Matrix (2025-12-28 to 2027-01-02, UTC): 129 contributions across 22 active days, longest streak 8 days, peak day 31 contributions." src="./assets/activity-matrix-dark.svg?v=2027-01-02-129" width="100%">
 </picture>
 
 <br/><br/>
